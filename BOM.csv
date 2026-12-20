@@ -1,0 +1,12 @@
+Item,Qty,Manufacturer,DigiKey Part Number,Unit Price USD
+NE555P,1,Texas Instruments,296-NE555P-ND,0.59000
+CD4017,1,Texas Instruments,296-2037-5-ND,1.39000
+2-pin power header,1,TE Connectivity,A106431-ND,1.17000
+Polarized capacitor,1,Panasonic,P966-ND,0.27000
+Non-polarized capacitor,1,KEMET,399-14065-1-ND,1.49000
+1 kOhm resistor,1,YAGEO,1.0KQBK-ND,0.10000
+470 Ohm resistors,1,YAGEO,470QBK-ND,0.11000
+Potentiometer,1,Bourns,PDB12-M4251-104BF-ND,1.10000
+LEDs,10,Lumimax Optoelectronic Technology,4491-LED5RED-ND,0.08000
+PCB,1,User-specified,,2.00000
+BOM total (informational),,,,
